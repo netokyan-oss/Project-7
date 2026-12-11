@@ -1,0 +1,19 @@
+CSC2820 Programming Project 7 - Repair Bot
+
+OPEN IN VISUAL STUDIO CODE
+1. Extract Neto7.zip.
+2. In VS Code, choose File > Open Folder and select the Neto7 folder.
+3. Install/enable the Extension Pack for Java if VS Code asks.
+4. Open src/Driver.java and press F5, then select "Run Repair Bot" if prompted.
+
+BUILD AND RUN FROM THE PROJECT ROOT (macOS / Linux)
+    mkdir -p bin
+    javac -Xlint:unchecked -d bin $(find src -name '*.java')
+    java -cp bin Driver
+
+IMPORTANT
+- Keep the supplied package/folder layout unchanged.
+- Run from the project root so maps/map.txt and assets/scifi.png are found.
+- The implementation fills in SpaceShip.loadMap, DirectedGraph.getBestPath,
+  SpaceShip.getBestPath, and adds spaceship.EuclideanHeuristic.
+- A* uses the supplied heap priority queue and linked dictionaries.
