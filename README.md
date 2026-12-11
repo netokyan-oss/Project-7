@@ -9,7 +9,8 @@ Opening the project in Visual Studio Code
 
 5 . Open src/Driver.java and run the program. If it appears, you can also use the Run Repair Bot launch configuration.
 Compile from the project folder and execute
-You need to have a Java JDK installed. Open the VS Code terminal to the main folder and run:
+You need to have a Java JDK installed.
+Open the VS Code terminal to the main folder and run:
 mkdir -p bin
 javac -Xlint:unchecked -d bin $(find src -name '*.java')
 java -cp bin Driver
