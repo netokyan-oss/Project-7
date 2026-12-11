@@ -6,6 +6,7 @@ Opening the project in Visual Studio Code
 2. Launch Visual Studio Code.
 3. Click on File → Open Folder, and navigate to the extracted Neto7 folder.
 4. Check that you have installed the Java Extension Pack in VS Code.
+
 5 . Open src/Driver.java and run the program. If it appears, you can also use the Run Repair Bot launch configuration.
 Compile from the project folder and execute
 You need to have a Java JDK installed. Open the VS Code terminal to the main folder and run:
